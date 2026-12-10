@@ -1,52 +1,37 @@
-# India stock news scanner: 09 Dec 2026 04:22
+# India stock news scanner: 10 Dec 2026 04:42
 
 > Research aid only, not investment advice. News is already public and often priced in. Verify every item at the source, check fundamentals and valuation, and consult a SEBI-registered advisor before acting.
 
 ## Watchlist candidates (positive news flow)
-### INFY: score +1.0 (news +0.0, trend +1.0)
-- Price Rs 1247: 1m +6%, 3m +10%; above 50-day avg
-- (+0.0) [Stock Market Live Updates: Sensex gains over 350 pts, Nifty above 25,950; Eternal, Infosys rise 1% each](https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-adani-power-hudco-share-price-09-december-2026/liveblog/136577602.cms) _Economic Times Markets_
-- (+0.0) [Stock Market Live Updates: Sensex gains over 350 pts, Nifty above 25,950; Eternal, Infosys rise 1% each](https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-adani-power-hudco-share-price-09-december-2026/liveblog/136577602.cms) _ET Stocks_
-- (+0.0) [Dr Reddy's, Infosys, UNO Minda shares: Top 3 stocks to buy; check ratings, target price, stop loss by Jay Thakkar](https://www.livemint.com/market/stock-market-news/dr-reddys-infosys-uno-minda-shares-top-3-stocks-to-buy-check-ratings-target-price-stop-loss-by-jay-thakkar-11796778761244.html) _Mint Markets_
+### HCLTECH: score +1.0 (news +0.0, trend +1.0)
+- Price Rs 1571: 1m +12%, 3m +22%; above 50-day avg
+- (+0.0) [Stock Market Highlights: Sensex rises 105 pts, Nifty ends above 25,950; HCLTech jumps 3%, Adani Ent drops 2%](https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-adani-power-hudco-share-price-09-december-2026/liveblog/136577602.cms) _Economic Times Markets_
+- (+0.0) [Stock Market Highlights: Sensex rises 105 pts, Nifty ends above 25,950; HCLTech jumps 3%, Adani Ent drops 2%](https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-adani-power-hudco-share-price-09-december-2026/liveblog/136577602.cms) _ET Stocks_
 
-### TCS: score +1.0 (news +0.0, trend +1.0)
-- Price Rs 2709: 1m +8%, 3m +18%; above 50-day avg
-- (+0.0) [Stock Market Highlights: Sensex ends 468 pts higher, Nifty above 25,800; TCS jumps 4%, JSW Steel 3%](https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-adani-enterprises-iocl-share-price-07-december-2026/liveblog/136512124.cms) _ET Stocks_
-
-### JSWSTEEL: score +1.0 (news +0.0, trend +1.0)
-- Price Rs 1346: 1m -1%, 3m +2%; above 50-day avg
-- (+0.0) [Stock Market Highlights: Sensex ends 468 pts higher, Nifty above 25,800; TCS jumps 4%, JSW Steel 3%](https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-adani-enterprises-iocl-share-price-07-december-2026/liveblog/136512124.cms) _ET Stocks_
-
-### BHARTIARTL: score +1.0 (news +0.0, trend +1.0)
-- Price Rs 2058: 1m -2%, 3m +12%; above 50-day avg
-- (+0.0) [Bharti Airtel, Eternal among 8 largecap stocks Axis Securities sees rising up to 23%](https://economictimes.indiatimes.com/markets/stocks/news/bharti-airtel-eternal-among-8-largecap-stocks-axis-securities-sees-rising-up-to-23/slideshow/136496576.cms) _ET Stocks_
-
-### DRREDDY: score +1.0 (news +0.0, trend +1.0)
-- Price Rs 1437: 1m +5%, 3m +24%; above 50-day avg
-- (+0.0) [Dr Reddy's, Infosys, UNO Minda shares: Top 3 stocks to buy; check ratings, target price, stop loss by Jay Thakkar](https://www.livemint.com/market/stock-market-news/dr-reddys-infosys-uno-minda-shares-top-3-stocks-to-buy-check-ratings-target-price-stop-loss-by-jay-thakkar-11796778761244.html) _Mint Markets_
-
-### TITAN: score +1.0 (news +0.0, trend +1.0)
-- Price Rs 4838: 1m -3%, 3m -4%; above 50-day avg
-- (+0.0) [Infosys ADRs jump over 4% after AI-led technology deal with TITAN: What does the partnership mean for the IT major?](https://www.livemint.com/market/stock-market-news/infosys-adrs-jump-over-4-after-ai-led-technology-deal-with-titan-what-does-the-partnership-mean-for-the-it-major-11796739778758.html) _Mint Markets_
-
-### HDFCBANK: score +1.0 (news +0.0, trend +1.0)
-- Price Rs 865: 1m +10%, 3m +21%; above 50-day avg
-- (+0.0) [This beaten-down stock under  ₹50 bags orders from HDFC Bank, Kanakia; should investors take note?](https://www.livemint.com/market/stock-market-news/this-beaten-down-stock-under-rs-50-bags-orders-from-hdfc-bank-kanakia-should-investors-take-note-11796733723288.html) _Mint Markets_
+### TECHM: score +1.0 (news +0.0, trend +1.0)
+- Price Rs 957: 1m +6%, 3m +22%; above 50-day avg; volume spike
+- (+0.0) [Nifty IT index rallies 7% in 4 days; Tech Mahindra, Coforge hit new highs](https://www.business-standard.com/markets/news/nifty-it-index-rallies-7-in-4-days-tech-mahindra-coforge-hit-new-highs-126120900574_1.html) _Business Standard Markets_
 
 ## Cautions (negative news flow)
+### COALINDIA: score -2.7 (news -1.7, trend -1.0)
+- Price Rs 392: 1m -2%, 3m -7%; below 50-day avg
+- (-2.0) [Stock to watch: Coal India, DCB Bank, SAIL, Power Grid, Mphasis](https://www.business-standard.com/markets/news/stock-to-watch-coal-india-dcb-bank-paytm-power-grid-mphasis-126121000030_1.html) _Business Standard Markets_
+- (+0.5) [ONGC, Coal India among top 10 dividend-yield stocks. Do you own any?](https://economictimes.indiatimes.com/markets/stocks/news/ongc-coal-india-among-top-10-dividend-yield-stocks-do-you-own-any/slideshow/136521276.cms) _ET Stocks_
+- (+0.0) [Top stocks to watch today: Power Grid, Coal India, SAIL, Mphasis, Zydus Lifesciences, HFCL and 5 others in focus](https://www.livemint.com/market/stock-market-news/top-stocks-to-watch-today-power-grid-coal-india-sail-mphasis-zydus-lifesciences-hfcl-and-5-others-in-focus-11796868192179.html) _Mint Markets_
+
 ### TATASTEEL: score -1.0 (news +0.0, trend -1.0)
-- Price Rs 165: 1m -11%, 3m -13%; below 50-day avg
-- (+0.0) [Tata Steel's  ₹16,756 crore open offer for APL Apollo: Check dates, price and other key details, should you participate?](https://www.livemint.com/market/stock-market-news/tata-steels-16-756-crore-open-offer-for-apl-apollo-check-dates-price-and-other-key-details-should-you-participate-11796725657691.html) _Mint Markets_
+- Price Rs 163: 1m -12%, 3m -12%; below 50-day avg
+- (+0.0) [APL Apollo Tubes jumps 4% after Tata Steel announces open offer schedule](https://www.business-standard.com/markets/news/apl-apollo-tubes-jumps-4-after-tata-steel-announced-open-offer-schedule-126120900378_1.html) _Business Standard Markets_
 
 ### ADANIENT: score -1.0 (news +0.0, trend -1.0)
-- Price Rs 2567: 1m -7%, 3m -13%; below 50-day avg
-- (+0.0) [Adani Enterprises' Rs 1,000 crore NCD issue opens tomorrow, offers up to 9.25% yield](https://economictimes.indiatimes.com/markets/stocks/news/adani-enterprises-rs-1000-crore-ncd-issue-opens-tomorrow-offers-up-to-9-25-yield/articleshow/136545704.cms) _Economic Times Markets_
+- Price Rs 2527: 1m -7%, 3m -14%; below 50-day avg
 - (+0.0) [Adani Enterprises' Rs 1,000 crore NCD issue opens tomorrow, offers up to 9.25% yield](https://economictimes.indiatimes.com/markets/stocks/news/adani-enterprises-rs-1000-crore-ncd-issue-opens-tomorrow-offers-up-to-9-25-yield/articleshow/136545704.cms) _ET Stocks_
 
-### COALINDIA: score -0.7 (news +0.3, trend -1.0)
-- Price Rs 391: 1m -2%, 3m -6%; below 50-day avg
-- (+0.5) [ONGC, Coal India among top 10 dividend-yield stocks. Do you own any?](https://economictimes.indiatimes.com/markets/stocks/news/ongc-coal-india-among-top-10-dividend-yield-stocks-do-you-own-any/slideshow/136521276.cms) _ET Stocks_
+### POWERGRID: score -0.9 (news -1.9, trend +1.0)
+- Price Rs 265: 1m +3%, 3m -1%; above 50-day avg
+- (-2.0) [Stock to watch: Coal India, DCB Bank, SAIL, Power Grid, Mphasis](https://www.business-standard.com/markets/news/stock-to-watch-coal-india-dcb-bank-paytm-power-grid-mphasis-126121000030_1.html) _Business Standard Markets_
+- (+0.0) [Top stocks to watch today: Power Grid, Coal India, SAIL, Mphasis, Zydus Lifesciences, HFCL and 5 others in focus](https://www.livemint.com/market/stock-market-news/top-stocks-to-watch-today-power-grid-coal-india-sail-mphasis-zydus-lifesciences-hfcl-and-5-others-in-focus-11796868192179.html) _Mint Markets_
 
-### ONGC: score -0.7 (news +0.3, trend -1.0)
-- Price Rs 226: 1m -3%, 3m -4%; below 50-day avg
+### ONGC: score -0.8 (news +0.2, trend -1.0)
+- Price Rs 222: 1m -5%, 3m -5%; below 50-day avg
 - (+0.5) [ONGC, Coal India among top 10 dividend-yield stocks. Do you own any?](https://economictimes.indiatimes.com/markets/stocks/news/ongc-coal-india-among-top-10-dividend-yield-stocks-do-you-own-any/slideshow/136521276.cms) _ET Stocks_
