@@ -1,43 +1,48 @@
-# India stock news scanner: 21 Dec 2026 03:50
+# India stock news scanner: 22 Dec 2026 03:43
 
 > Research aid only, not investment advice. News is already public and often priced in. Verify every item at the source, check fundamentals and valuation, and consult a SEBI-registered advisor before acting.
 
 ## Watchlist candidates (positive news flow)
-### ITC: score +1.0 (news +0.0, trend +1.0)
-- Price Rs 304: 1m +1%, 3m +14%; above 50-day avg
-- (+0.0) [ITC among 4 stocks closed above VWAP. Do you own any?](https://economictimes.indiatimes.com/markets/stocks/news/itc-among-4-stocks-closed-above-vwap-do-you-own-any/slideshow/136839461.cms) _Economic Times Markets_
-- (+0.0) [ITC among 4 stocks closed above VWAP. Do you own any?](https://economictimes.indiatimes.com/markets/stocks/news/itc-among-4-stocks-closed-above-vwap-do-you-own-any/slideshow/136839461.cms) _ET Stocks_
-
 ### HAL: score +1.0 (news +0.0, trend +1.0)
-- Price Rs 5806: 1m +22%, 3m +21%; above 50-day avg
+- Price Rs 5762: 1m +20%, 3m +20%; above 50-day avg
+- (+0.0) [Kotak Neo raises HAL target price; 'Buy' rating on Alivus Life; here's why](https://www.business-standard.com/markets/news/kotak-neo-raises-hal-target-price-buy-rating-on-alivus-life-here-s-why-126122200094_1.html) _Business Standard Markets_
+- (+0.0) [HAL shares jump 7% to fresh high amid reports of Tejas Mk1A's IAF induction](https://www.business-standard.com/markets/news/hal-shares-jump-7-to-fresh-high-amid-reports-of-tejas-mk1a-s-iaf-induction-126122100132_1.html) _Business Standard Markets_
 - (+0.0) [Stocks to watch today: HAL, Alembic Pharma, Dr Reddy's, Lenskart, Lupin](https://www.business-standard.com/markets/news/stocks-to-watch-today-hal-alembic-pharma-dr-reddy-s-lenskart-lupin-126122100064_1.html) _Business Standard Markets_
 
-### HINDUNILVR: score +1.0 (news +0.0, trend +1.0)
-- Price Rs 2160: 1m +4%, 3m +11%; above 50-day avg
-- (+0.0) [Sun Pharma surges 5%, hits new high; market cap crosses ₹5 trn, beats HUL](https://www.business-standard.com/markets/news/sun-pharma-surges-5-hits-new-high-market-cap-crosses-5-trn-beats-hul-126121800389_1.html) _Business Standard Markets_
+### HCLTECH: score +1.0 (news +0.0, trend +1.0)
+- Price Rs 1452: 1m +8%, 3m +16%; above 50-day avg
+- (+0.0) [Stocks to watch: BEML, HCLTech, Vedanta, Allcargo Global, Crystal Crop](https://www.business-standard.com/markets/news/stocks-to-watch-beml-hcltech-vedanta-allcargo-global-crystal-crop-126122200089_1.html) _Business Standard Markets_
+- (+0.0) [Top stocks to watch today: HCL Tech, Adani Enterprises, Nazara Tech shares in focus on Tuesday, Dec 22 | Full list here](https://www.livemint.com/market/stock-market-news/top-stocks-to-watch-today-hcl-tech-adani-ent-nazara-tech-shares-in-focus-on-tuesday-dec-22-full-list-here-11797903283415.html) _Mint Markets_
 
-### SUNPHARMA: score +0.6 (news -0.4, trend +1.0)
-- Price Rs 2173: 1m +14%, 3m +16%; above 50-day avg
-- (-1.0) [Bulls in charge! Sun Pharma, Honasa, Urban Company, Ather hit record highs](https://www.business-standard.com/markets/news/bulls-in-charge-sun-pharma-honasa-urban-company-ather-energy-hit-record-highs-126121800295_1.html) _Business Standard Markets_
-- (+0.0) [Sun Pharma among 5 stocks that hit 52-week highs and rallied up to 16% in a month](https://economictimes.indiatimes.com/markets/stocks/news/sun-pharma-among-5-stocks-that-hit-52-week-highs-and-rallied-up-to-16-in-a-month/slideshow/136852405.cms) _Economic Times Markets_
-- (+0.0) [Sun Pharma among 5 stocks that hit 52-week highs and rallied up to 16% in a month](https://economictimes.indiatimes.com/markets/stocks/news/sun-pharma-among-5-stocks-that-hit-52-week-highs-and-rallied-up-to-16-in-a-month/slideshow/136852405.cms) _ET Stocks_
+### TRENT: score +1.0 (news +0.0, trend +1.0)
+- Price Rs 3235: 1m -1%, 3m +15%; above 50-day avg; volume spike
+- (+0.0) [Sensex rejig: Trent gains 3%, Shriram Finance slips post changes](https://www.business-standard.com/markets/news/sensex-rejig-trent-gains-3-shriram-finance-slips-post-changes-126122100564_1.html) _Business Standard Markets_
+
+### HINDALCO: score +1.0 (news +0.0, trend +1.0)
+- Price Rs 920: 1m -1%, 3m -7%; above 50-day avg
+- (+0.0) [Here's why Angel One is bullish on Hindalco, Medanta, KFin Technologies](https://www.business-standard.com/markets/news/nifty-trend-remains-indecisive-angel-one-bullish-on-these-3-stocks-126122100059_1.html) _Business Standard Markets_
 
 ## Cautions (negative news flow)
+### HDFCBANK: score -6.6 (news -7.6, trend +1.0)
+- Price Rs 868: 1m +3%, 3m +19%; above 50-day avg
+- (-2.0) [Stocks to buy: Jefferies lists HDFC Bank, Groww among its 10 top stock picks for 2027](https://economictimes.indiatimes.com/markets/stocks/news/stocks-to-buy-jefferies-lists-hdfc-bank-groww-among-its-10-top-stock-picks-for-2027/slideshow/136914992.cms) _Economic Times Markets_
+- (-2.0) [Stocks to buy in 2027: HDFC Bank, Nestle, and 4 others with up to 36% upside potential. Own any?](https://economictimes.indiatimes.com/markets/stocks/news/stocks-to-buy-in-2027-hdfc-bank-nestle-and-4-others-with-up-to-36-upside-potential-own-any/slideshow/136914445.cms) _Economic Times Markets_
+- (-2.0) [Stocks to buy: Jefferies lists HDFC Bank, Groww among its 10 top stock picks for 2027](https://economictimes.indiatimes.com/markets/stocks/news/stocks-to-buy-jefferies-lists-hdfc-bank-groww-among-its-10-top-stock-picks-for-2027/slideshow/136914992.cms) _ET Stocks_
+
 ### DRREDDY: score -1.0 (news +0.0, trend -1.0)
-- Price Rs 1337: 1m -5%, 3m +14%; below 50-day avg
+- Price Rs 1327: 1m -5%, 3m +12%; below 50-day avg
 - (+0.0) [Stocks to watch today: HAL, Alembic Pharma, Dr Reddy's, Lenskart, Lupin](https://www.business-standard.com/markets/news/stocks-to-watch-today-hal-alembic-pharma-dr-reddy-s-lenskart-lupin-126122100064_1.html) _Business Standard Markets_
-- (+0.0) [Best 3 stocks to buy: Ganesh Dongre of Anand Rathi recommends Grasim, Dr Reddy's Lab, SBI shares | Targets, market view](https://www.livemint.com/market/stock-market-news/best-3-stocks-to-buy-ganesh-dongre-of-anand-rathi-recommends-grasim-dr-reddys-lab-sbi-shares-targets-market-view-11797756272112.html) _Mint Markets_
 
-### SBIN: score -0.3 (news -1.3, trend +1.0)
-- Price Rs 1093: 1m -5%, 3m +11%; above 50-day avg
-- (-1.5) [Bank dividend king: SBI vs HDFC Bank vs ICICI Bank vs Bank of Baroda - Which bank paid the biggest dividend in 2026?](https://www.livemint.com/market/stock-market-news/bank-dividend-king-sbi-vs-hdfc-bank-vs-icici-bank-vs-bank-of-baroda-which-bank-paid-the-biggest-dividend-in-2026-11797768344469.html) _Mint Markets_
-- (+0.0) [Stock to buy this week: Physicswallah shares up 25% in six months - SBI Securities sees further gains - Should you buy?](https://www.livemint.com/market/stock-market-news/stock-to-buy-this-week-physicswallah-shares-up-25-in-six-months-sbi-securities-sees-further-gains-should-you-buy-11797769982393.html) _Mint Markets_
-- (+0.0) [Best 3 stocks to buy: Ganesh Dongre of Anand Rathi recommends Grasim, Dr Reddy's Lab, SBI shares | Targets, market view](https://www.livemint.com/market/stock-market-news/best-3-stocks-to-buy-ganesh-dongre-of-anand-rathi-recommends-grasim-dr-reddys-lab-sbi-shares-targets-market-view-11797756272112.html) _Mint Markets_
+### ADANIENT: score -1.0 (news +0.0, trend -1.0)
+- Price Rs 2266: 1m -16%, 3m -25%; below 50-day avg; volume spike
+- (+0.0) [GQG Partners offloads $1 bn stake in Adani Enterprises amid stock decline](https://www.business-standard.com/markets/news/gqg-partners-offloads-1-bn-stake-in-adani-enterprises-amid-stock-decline-126122100413_1.html) _Business Standard Markets_
+- (+0.0) [Adani Enterprises sinks 9% on heavy volume; stock hits 8-month low](https://www.business-standard.com/markets/news/adani-enterprises-sinks-9-on-heavy-volume-stock-hits-8-month-low-126122100142_1.html) _Business Standard Markets_
+- (+0.0) [Top stocks to watch today: HCL Tech, Adani Enterprises, Nazara Tech shares in focus on Tuesday, Dec 22 | Full list here](https://www.livemint.com/market/stock-market-news/top-stocks-to-watch-today-hcl-tech-adani-ent-nazara-tech-shares-in-focus-on-tuesday-dec-22-full-list-here-11797903283415.html) _Mint Markets_
 
-### ICICIBANK: score -0.3 (news -1.3, trend +1.0)
-- Price Rs 1629: 1m +1%, 3m +21%; above 50-day avg
-- (-1.5) [Bank dividend king: SBI vs HDFC Bank vs ICICI Bank vs Bank of Baroda - Which bank paid the biggest dividend in 2026?](https://www.livemint.com/market/stock-market-news/bank-dividend-king-sbi-vs-hdfc-bank-vs-icici-bank-vs-bank-of-baroda-which-bank-paid-the-biggest-dividend-in-2026-11797768344469.html) _Mint Markets_
+### SBIN: score -0.6 (news -1.6, trend +1.0)
+- Price Rs 1083: 1m -7%, 3m +9%; above 50-day avg
+- (-2.0) [Indian Bank is the best all-round PSU lender, says expert; how it compares with SBI and Bank of Maharashtra](https://www.livemint.com/market/stock-market-news/indian-bank-is-the-best-all-round-psu-lender-says-expert-how-it-compares-with-sbi-and-bank-of-maharashtra-11797844862140.html) _Mint Markets_
 
-### HDFCBANK: score -0.3 (news -1.3, trend +1.0)
-- Price Rs 873: 1m +6%, 3m +22%; above 50-day avg
-- (-1.5) [Bank dividend king: SBI vs HDFC Bank vs ICICI Bank vs Bank of Baroda - Which bank paid the biggest dividend in 2026?](https://www.livemint.com/market/stock-market-news/bank-dividend-king-sbi-vs-hdfc-bank-vs-icici-bank-vs-bank-of-baroda-which-bank-paid-the-biggest-dividend-in-2026-11797768344469.html) _Mint Markets_
+### NESTLEIND: score -0.6 (news -1.6, trend +1.0)
+- Price Rs 1310: 1m -1%, 3m -5%; above 50-day avg
+- (-2.0) [HDFC Bank, Nestle India, Godawari Power, Rentomojo and more: Nirmal Bang shares New Year 2027 picks; check targets](https://www.livemint.com/market/stock-market-news/hdfc-bank-nestle-india-godawari-power-rentomojo-and-more-nirmal-bang-shares-new-year-2027-picks-check-targets-11797844159678.html) _Mint Markets_
