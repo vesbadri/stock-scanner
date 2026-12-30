@@ -1,36 +1,31 @@
-# India stock news scanner: 29 Dec 2026 04:57
+# India stock news scanner: 30 Dec 2026 03:46
 
 > Research aid only, not investment advice. News is already public and often priced in. Verify every item at the source, check fundamentals and valuation, and consult a SEBI-registered advisor before acting.
 
 ## Watchlist candidates (positive news flow)
+### MARUTI: score +1.0 (news +0.0, trend +1.0)
+- Price Rs 13044: 1m -6%, 3m +8%; above 50-day avg
+- (+0.0) [Stock Market Highlights: Sensex settles 337 pts lower post CAS, Nifty below 25,250; Maruti, Cipla drop 2% each](https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-tata-motors-ola-electric-share-price-29-december-2026/liveblog/137125332.cms) _Economic Times Markets_
+- (+0.0) [Stock Market Highlights: Sensex settles 337 pts lower post CAS, Nifty below 25,250; Maruti, Cipla drop 2% each](https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-tata-motors-ola-electric-share-price-29-december-2026/liveblog/137125332.cms) _ET Stocks_
+
+### CIPLA: score +1.0 (news +0.0, trend +1.0)
+- Price Rs 1511: 1m +5%, 3m +8%; above 50-day avg
+- (+0.0) [Stock Market Highlights: Sensex settles 337 pts lower post CAS, Nifty below 25,250; Maruti, Cipla drop 2% each](https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-tata-motors-ola-electric-share-price-29-december-2026/liveblog/137125332.cms) _Economic Times Markets_
+- (+0.0) [Stock Market Highlights: Sensex settles 337 pts lower post CAS, Nifty below 25,250; Maruti, Cipla drop 2% each](https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-tata-motors-ola-electric-share-price-29-december-2026/liveblog/137125332.cms) _ET Stocks_
+
 ### SBIN: score +1.0 (news +0.0, trend +1.0)
-- Price Rs 1091: 1m -3%, 3m +11%; above 50-day avg
-- (+0.0) [Shriram Food Industry IPO: Why SBI Securities recommends avoiding the issue](https://www.business-standard.com/markets/news/shriram-food-industry-ipo-why-sbi-securities-recommends-avoiding-the-issue-126122800139_1.html) _Business Standard Markets_
+- Price Rs 1090: 1m -6%, 3m +11%; above 50-day avg
+- (+0.0) [Mukul Agrawal portfolio stock up 440% in 5 years, SBI Sec bullish on Daawat rice maker, LT Foods | Check target price](https://www.livemint.com/market/stock-market-news/mukul-agrawal-portfolio-stock-up-440-in-5-years-sbi-sec-bullish-on-daawat-rice-maker-lt-foods-check-target-price-11798549753937.html) _Mint Markets_
 
 ## Cautions (negative news flow)
-### DRREDDY: score -1.0 (news +0.0, trend -1.0)
-- Price Rs 1354: 1m -3%, 3m +12%; below 50-day avg
-- (+0.0) [Dr Reddy's shares rise nearly 3% despite CEO's exit; Nomura remains bullish](https://www.business-standard.com/markets/news/dr-reddy-s-shares-rise-nearly-3-despite-ceo-s-exit-nomura-remains-bullish-126122800338_1.html) _Business Standard Markets_
-- (+0.0) [Stocks to watch: Infosys, Dr Reddy's, Olectra Green, IREDA, Tata Power](https://www.business-standard.com/markets/news/stocks-to-watch-december-28-infosys-dr-reddy-s-olectra-green-ireda-tata-power-126122800085_1.html) _Business Standard Markets_
-
-### RELIANCE: score -1.0 (news +0.0, trend -1.0)
-- Price Rs 1222: 1m -12%, 3m +0%; below 50-day avg
-- (+0.0) [Adani Beats Tata &amp; Reliance in 2026: What Went Right?](https://economictimes.indiatimes.com/markets/stocks/news/adani-beats-tata-reliance-in-2026-what-went-right/videoshow/137062071.cms) _Economic Times Markets_
-- (+0.0) [Adani Beats Tata &amp; Reliance in 2026: What Went Right?](https://economictimes.indiatimes.com/markets/stocks/news/adani-beats-tata-reliance-in-2026-what-went-right/videoshow/137062071.cms) _ET Stocks_
+### TCS: score -1.0 (news +0.0, trend -1.0)
+- Price Rs 2500: 1m -4%, 3m +20%; below 50-day avg
+- (+0.0) [Tata Group's 2026 roller coaster:  ₹3 lakh crore market-cap loss, TCS selloff and 10 defining events | Experts decode](https://www.livemint.com/market/stock-market-news/tata-groups-2026-roller-coaster-rs-3-lakh-crore-market-cap-loss-tcs-selloff-and-10-defining-events-experts-decode-11798540573395.html) _Mint Markets_
 
 ### ADANIPORTS: score -1.0 (news +0.0, trend -1.0)
-- Price Rs 1826: 1m -4%, 3m +1%; below 50-day avg
-- (+0.0) [Stock Market Highlights: Sensex settles 340 pts higher post CAS, Nifty above 25,350; Adani Ports, DRL rise 2% each](https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-tcs-eicher-motors-share-price-28-december-2026/liveblog/137094554.cms) _Economic Times Markets_
+- Price Rs 1840: 1m -1%, 3m +3%; below 50-day avg
 - (+0.0) [Stock Market Highlights: Sensex settles 340 pts higher post CAS, Nifty above 25,350; Adani Ports, DRL rise 2% each](https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-tcs-eicher-motors-share-price-28-december-2026/liveblog/137094554.cms) _ET Stocks_
-- (+0.0) [GRSE vs Mazagon Dock vs Adani Ports vs Shipping Corporation of India: Best shipping and maritime defence stocks to buy?](https://www.livemint.com/market/stock-market-news/grse-vs-mazagon-dock-vs-adani-ports-vs-shipping-corporation-of-india-best-shipping-and-maritime-defence-stocks-to-buy-11798453349543.html) _Mint Markets_
 
-### INFY: score -0.6 (news +0.4, trend -1.0)
-- Price Rs 1084: 1m -6%, 3m +7%; below 50-day avg
-- (+0.5) [TCS and Infosys among 5 stocks with highest dividend yield. Check these income generators](https://economictimes.indiatimes.com/markets/stocks/news/tcs-and-infosys-among-5-stocks-with-highest-dividend-yield-check-these-income-generators/slideshow/137057933.cms) _Economic Times Markets_
-- (+0.5) [TCS and Infosys among 5 stocks with highest dividend yield. Check these income generators](https://economictimes.indiatimes.com/markets/stocks/news/tcs-and-infosys-among-5-stocks-with-highest-dividend-yield-check-these-income-generators/slideshow/137057933.cms) _ET Stocks_
-- (+0.0) [Stocks to watch: Infosys, Dr Reddy's, Olectra Green, IREDA, Tata Power](https://www.business-standard.com/markets/news/stocks-to-watch-december-28-infosys-dr-reddy-s-olectra-green-ireda-tata-power-126122800085_1.html) _Business Standard Markets_
-
-### TCS: score -0.6 (news +0.4, trend -1.0)
-- Price Rs 2488: 1m -3%, 3m +19%; below 50-day avg
-- (+0.5) [TCS and Infosys among 5 stocks with highest dividend yield. Check these income generators](https://economictimes.indiatimes.com/markets/stocks/news/tcs-and-infosys-among-5-stocks-with-highest-dividend-yield-check-these-income-generators/slideshow/137057933.cms) _Economic Times Markets_
-- (+0.5) [TCS and Infosys among 5 stocks with highest dividend yield. Check these income generators](https://economictimes.indiatimes.com/markets/stocks/news/tcs-and-infosys-among-5-stocks-with-highest-dividend-yield-check-these-income-generators/slideshow/137057933.cms) _ET Stocks_
+### IRCTC: score -0.6 (news +0.4, trend -1.0)
+- Price Rs 432: 1m -6%, 3m -6%; below 50-day avg
+- (+0.5) [PSU dividend race: IRCTC vs IRCON vs RVNL - Which railway PSU stock to buy ahead of record date? Check technical targets](https://www.livemint.com/market/stock-market-news/psu-dividend-battle-irctc-vs-ircon-vs-rvnl-which-railway-psu-stock-to-buy-ahead-of-upcoming-record-date-check-techni-11798538996206.html) _Mint Markets_
